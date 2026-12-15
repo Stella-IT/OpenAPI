@@ -63,7 +63,7 @@ export default defineConfig({
 전화번호: 1533-7848
 이메일주소: contact@stella-it.com
 통판업신고번호: 2024-서울금천-1834`.replace(/\n/g, '<br>'),
-      copyright: 'Copyright © 2025 Stella IT. All rights reserved.',
+      copyright: 'Copyright © 2026 Stella IT. All rights reserved.',
     }
   }
 })
